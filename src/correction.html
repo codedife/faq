@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Correction</title>
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .flex{
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+            padding: 20px;
+            cursor: pointer;
+            background-color: antiquewhite;
+        }
+
+        .question-container .content{
+            max-height: 0px;
+            overflow: hidden;
+            transition: ease-in-out .4s;
+            background-color: grey;
+
+        }
+
+        .main{
+            min-height: 40rem;
+            width: 100%;
+            background-color: aliceblue;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px 10px;
+        }
+
+        .toggle-btn{
+            height: 20px;
+            width: 20px;
+            border-radius: 10px;
+            background-color: rgb(255, 70, 255);
+            color: white;
+            cursor: pointer;
+            border: none;
+            
+        }
+    </style>
+</head>
+<body>
+    
+
+    <section class="main">
+        <div class="">
+             <div class="question-container">
+                <div class="flex">
+                    <h4>Is Frontend Mentor Free?</h4>
+                    <button class="toggle-btn">+</button>
+                </div>
+                <div class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat explicabo quo est.</div>
+            </div>
+        </div>
+
+        <div class="">
+             <div class="question-container">
+                <div class="flex">
+                    <h4>Can i use frontend mentor project in my portfolio?</h4>
+                    <button class="toggle-btn">+</button>
+                </div>
+                <div class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat explicabo quo est.</div>
+            </div>
+        </div>
+
+        <div class="">
+            <div class="question-container">
+                <div class="flex">
+                    <h4>How can i get help if i am stuck on a challenge?</h4>
+                    <button class="toggle-btn">+</button>
+                </div>
+                <div class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat explicabo quo est.</div>
+            </div>
+            
+        </div>
+    </section>
+
+
+    <script>
+        const btn = document.querySelectorAll(".question-container");
+       btn.forEach((b)=>{
+        b.addEventListener("click", ()=>{
+            const firstChild = b.firstElementChild;
+            const buttonT = firstChild.querySelector(".toggle-btn")
+             if(buttonT.innerHTML == "+"){
+                b.lastElementChild.style.maxHeight = "100px";
+                b.lastElementChild.style.padding = "20px";
+                
+                buttonT.innerHTML = "-"
+            }else{
+                b.lastElementChild.style.maxHeight = "0px";
+                b.lastElementChild.style.padding = "0px";
+                buttonT.innerHTML = "+"
+             }
+        })
+       })
+    </script>
+</body>
+</html>

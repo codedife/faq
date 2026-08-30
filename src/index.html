@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+<link rel="stylesheet" href="./output.css">
+<style>
+  .back{
+    background-image: url(../faq-accordion-main/assets/images/background-pattern-desktop.svg);
+    background-repeat: no-repeat;
+    background-color: antiquewhite;
+      width: 100%;
+      height:20vh;
+      background-size: cover;
+  }
+
+   
+
+  /* Responsive design */
+@media (max-width: 768px) {
+  .back {
+    background-size: auto 30vh;
+    height:70vh;
+    padding: 0 20px;
+  }
+
+  .back > div {
+    width: 80vw;
+    height: auto;
+    margin-top: 10rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .back {
+    background-size: auto 25vh;
+    padding: 0 15px;
+  }
+
+  .back > div {
+    width: 90vw;
+    height: auto;
+    margin-top: 8rem;
+    padding: 20px;
+  }
+
+  .back > div p.text-\[40px\] {
+    font-size: 32px;
+  }
+
+  .div2 p {
+    font-size: 11px;
+  }
+
+  .div2 img {
+    flex-shrink: 0;
+  }
+  #class{
+    height:45vh;
+  }
+}
+</style>
+</head>
+<body class="back flex justify-center">
+    <div class="w-[30vw] h-[45vh]  rounded-[10px] bg-white space-y-5 mt-44 p-5" id="class">
+      <div class="flex flex-row items-center space-x-2 ">
+        <img src="../faq-accordion-main/assets/images/icon-star.svg" alt="" class="h-7">
+        <p class="text-[40px] font-extrabold font-serif">
+          FAQs
+        </p>
+      </div>
+      <div class="flex flex-col space-y-2 div1">
+        <div class="flex flex-row items-center justify-between div2">
+          <p class="p1 text-[12px] font-bold">
+            What is Frontend Mentor, and how will it help me?
+          </p>
+          <img src="../faq-accordion-main/assets/images/icon-plus.svg" alt="" onclick="changeElement()" class="pls h-5">
+          <img src="../faq-accordion-main/assets/images/icon-minus.svg" alt="" onclick="changeElement()" class="min h-5 hidden">
+        </div>
+        <hr class="border-[1px] bg-gray-500 ">
+        <div class="flex flex-row items-center justify-between div2">
+          <p class="p2 text-[12px] font-bold">
+            Is Frontend Mentor free?
+          </p>
+          <img src="../faq-accordion-main/assets/images/icon-plus.svg" alt="" onclick="changeElement2()" class="pl h-5">
+          <img src="../faq-accordion-main/assets/images/icon-minus.svg" alt="" onclick="changeElement2()" class="mi h-5 hidden">
+        </div>
+        <hr class="border-[1px] bg-gray-500 ">
+        <div class="flex flex-row items-center justify-between div2">
+          <p class="p3 text-[12px] font-bold">
+            Can I use Frontend Mentor projects in my portfolio
+          </p>
+          <img src="../faq-accordion-main/assets/images/icon-plus.svg" alt="" onclick="changeElement3()" class="f h-5">
+          <img src="../faq-accordion-main/assets/images/icon-minus.svg" alt="" onclick="changeElement3()" class="d h-5 hidden">
+        </div>
+        <hr class="border-[1px] bg-gray-500 ">
+            <div class="flex flex-row items-center justify-between div2">
+          <p class="p4 text-[12px] font-bold">
+              How can I get help if i'm stuck on a challenge?
+          </p>
+          <img src="../faq-accordion-main/assets/images/icon-plus.svg" alt="" onclick="changeElement4()" class="p h-5">
+          <img src="../faq-accordion-main/assets/images/icon-minus.svg" alt="" onclick="changeElement4()" class="m h-5 hidden">
+        </div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
